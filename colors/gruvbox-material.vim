@@ -2835,7 +2835,7 @@ highlight! link goVarArgs Grey
 " }}}
 " nvim-treesitter/nvim-treesitter {{{
 highlight! link goTSInclude Purple
-highlight! link goTSNamespace Fg
+highlight! link goTSNamespace YellowItalic
 highlight! link goTSConstBuiltin AquaItalic
 if has('nvim-0.8')
   highlight! link @include.go goTSInclude
